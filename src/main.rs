@@ -1,7 +1,6 @@
 use std::time::Instant;
-mod easy;
-mod hard;
-mod medium;
+
+use leetcode::*;
 
 fn main() {
     let instant = Instant::now();
