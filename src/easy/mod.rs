@@ -26,3 +26,12 @@ pub fn is_palindrome(x: i32) -> bool {
 
     //inv_order == x
 }
+
+/// [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
+pub fn search_insert(nums: Vec<i32>, target: i32) -> i32 {
+    nums.iter()
+        .enumerate()
+        .find(|(_, value)| target <= **value)
+        .unwrap_or((nums.len(), &0))
+        .0 as i32
+}

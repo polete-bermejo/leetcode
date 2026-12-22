@@ -4,6 +4,6 @@ use leetcode::*;
 
 fn main() {
     let instant = Instant::now();
-    dbg!(easy::is_palindrome(14541));
+    dbg!(easy::search_insert(vec![1, 3, 5, 6], 5));
     println!("{:?}", instant.elapsed());
 }
